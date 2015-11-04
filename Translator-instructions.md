@@ -24,4 +24,14 @@ Only translate the items with an "Edit" button next to them (click on the triang
 
 ### Contact form
 
-- http://local.durhamatletico.com/admin/config/regional/config-translation/contact_form
+- https://www.durhamatletico.com/admin/config/regional/config-translation/contact_form
+
+### Blocks
+
+#### Winter 2016 Promo
+
+- https://wwww.durhamatletico.com/admin/structure/block/manage/atletico_winter2016promo/translate
+
+#### Recent Posts
+
+- https://wwww.durhamatletico.com/admin/structure/block/manage/atletico_views_block__posts_block_1/translate
