@@ -12,3 +12,6 @@ It might be overwhelming at first, but most of these areas our users will never 
 
 These can be viewed and translated at: https://www.durhamatletico.com/admin/config/regional/config-translation/user_fields
 
+### Contact form
+
+- http://local.durhamatletico.com/admin/config/regional/config-translation/contact_form
