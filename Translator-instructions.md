@@ -12,6 +12,16 @@ It might be overwhelming at first, but most of these areas our users will never 
 
 These can be viewed and translated at: https://www.durhamatletico.com/admin/config/regional/config-translation/user_fields
 
+### Main menu
+
+Only translate the items with an "Edit" button next to them (click on the triangle to the right of Edit, then select Translate)
+
+- https://www.durhamatletico.com/admin/structure/menu/manage/main
+
+### Footer menu
+
+- https://www.durhamatletico.com/admin/structure/menu/manage/footer
+
 ### Contact form
 
 - http://local.durhamatletico.com/admin/config/regional/config-translation/contact_form
